@@ -1,0 +1,7 @@
+{
+  "name": "NoteSnap AI",
+  "description": "Lecture to Knowledge Compression Engine. Convert handwritten notes and whiteboards into structured study guides, revision sheets, and flashcards using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
